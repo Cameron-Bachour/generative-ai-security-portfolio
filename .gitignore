@@ -1,0 +1,51 @@
+# Python environments and generated output
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+
+# Environment files and cloud credentials
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+application_default_credentials.json
+.aws/
+.gcloud/
+.kube/
+
+# Local private keys and credential bundles
+id_rsa
+id_ed25519
+id_ecdsa
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local application state
+.chainlit/
+.chromadb/
+rag_data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Terraform execution state and local variable values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
